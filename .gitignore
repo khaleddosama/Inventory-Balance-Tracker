@@ -1,0 +1,29 @@
+# Visual Studio cache
+.vs/
+*.sdf
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# Build directories
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Generated files
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.lst
+*.tlog
+*.log
+*.pch
+*.ipch
+
+# Windows files
+Thumbs.db
+Desktop.ini
