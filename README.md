@@ -6,16 +6,16 @@
 - **Project Title:** Inventory Movement and Balance Tracker
 - **Team Number:** 1
 
-## Team Members 
+## Team Members
 
-| Student ID | Student Name
-
-| حمزة رائف عزت محمود عزالدين |  212401621 
-| 212401275  | محمد سعد سليمان المصلحي 
-| 212400405  | خالد أسامة عبداللطيف سليم  
-| 212400571  | عبدالرحمن شريف حسن 
-| 212401795  | عبدالرحمن ايهاب حسان عبدالهادي
-| 212401837  | محمد ياسر حسن محمد محمد الحداد 
+| Student name | Student ID | Main contribution |
+| :--- | :--- | :--- |
+| حمزة رائف عزت محمود عزالدين | 212401621 | **Team A — Net Movement Processing:** Input declarations, unsigned extension, net movement calculation, input and movement output, unit testing |
+| خالد أسامة عبداللطيف سليم | 212400405 | **Team A — Net Movement Processing:** Input declarations, unsigned extension, net movement calculation, input and movement output, unit testing |
+| عبدالرحمن شريف حسن | 212400571 | **Team A — Net Movement Processing:** Input declarations, unsigned extension, net movement calculation, input and movement output, unit testing |
+| محمد سعد سليمان المصلحي | 212401275 | **Team B — Inventory Balance Processing:** Balance declarations, running balance calculation, closing balance calculation, balance output, unit testing |
+| عبدالرحمن ايهاب حسان عبدالهادي | 212401795 | **Team B — Inventory Balance Processing:** Balance declarations, running balance calculation, closing balance calculation, balance output, unit testing |
+| محمد ياسر حسن محمد محمد الحداد | 212401837 | **Team B — Inventory Balance Processing:** Balance declarations, running balance calculation, closing balance calculation, balance output, unit testing | 
 
 ## Application Overview
 
@@ -44,9 +44,14 @@ The second loop starts with the zero-extended opening balance in `EAX`. It adds 
 
 ## AI Assistance Declaration
 
-OpenAI Codex helped with parts of this project.
+AI tools were used during this project in accordance with the course's academic integrity guidelines:
+
+* **Codex:** Used selectively when hitting technical roadblocks or encountering unfamiliar errors, to explain concepts, diagnose errors, review logic, and assist with debugging.
+* **Gemini:** Used to structure and format the project `README.md` (including organizing team members, team splits, and documentation layout).
+
+All team members understand the final submitted implementation and can explain the code and logic during the project discussion and live modification exercise.
 
 
 ## Team Declaration
 
-Pending confirmation from all team members that they have reviewed the complete implementation and can explain, debug, and modify it during the project discussion.
+We confirm that all team members have reviewed the submitted implementation, understand its logic, and can explain and modify it during the project discussion and live modification exercise.
