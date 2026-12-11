@@ -2,9 +2,20 @@
 
 ## Project Information
 
-- **Project ID:MASM-P02
-- **Project Title:Inventory Movement and Balance Tracker
-- **Team Number:1
+- **Project ID:** MASM-P02
+- **Project Title:** Inventory Movement and Balance Tracker
+- **Team Number:** 1
+
+## Team Members 
+
+| Student ID | Student Name
+
+| حمزة رائف عزت محمود عزالدين |  212401621 
+| 212401275  | محمد سعد سليمان المصلحي 
+| 212400405  | خالد أسامة عبداللطيف سليم  
+| 212400571  | عبدالرحمن شريف حسن 
+| 212401795  | عبدالرحمن ايهاب حسان عبدالهادي
+| 212401837  | محمد ياسر حسن محمد محمد الحداد 
 
 ## Application Overview
 
@@ -30,3 +41,12 @@ The second loop starts with the zero-extended opening balance in `EAX`. It adds 
 - **Public tests passed** (8 of 8, T01 through T08). The saved console and debugger results match the handbook's expected values. [Test evidence](Evidence/)
 - **Public tests failed** (0 of 8).
 - **Known limitations** include a fixed length of four periods and predefined inputs in the range 0 to 65,535. Changing the inputs requires editing the declarations in `Main.asm` and rebuilding.
+
+## AI Assistance Declaration
+
+OpenAI Codex helped with parts of this project.
+
+
+## Team Declaration
+
+Pending confirmation from all team members that they have reviewed the complete implementation and can explain, debug, and modify it during the project discussion.
